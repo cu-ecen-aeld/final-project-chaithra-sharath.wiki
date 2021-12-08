@@ -14,9 +14,16 @@
 
 ### Challenges:
 
+1. Removing the dependency of WiringPi library
 
+2. Build failure when linux-tools-gpio option was set in the Device drivers under kernel options of make menuconfig terminal. This took a ehile to realize and revert to fix the build error.
+
+3.Sending direct integer values over ssh was not successful. The whole buffer had to be converted to a string to be transmitted over the socket.
 
 ### Lessons learned:
 
+1. Buildroot custom image
+
+2. Interfacing components with GPIO capabilities to generate the custom image
 
 ## Demo video link
