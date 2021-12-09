@@ -4,11 +4,11 @@
 
 1. Description of the project and motivation
 
-2. Show the set up and the sensors used
+2. Walkthrough block diagram
 
-3. Demo the project
+3. Show the set up and the sensors used
 
-4. While Demo is running, walkthrough block diagram and code
+4. Demo the project
 
 5. Once the project completes execution, show the matrix printed at server and client. Show LCD output. 
 
