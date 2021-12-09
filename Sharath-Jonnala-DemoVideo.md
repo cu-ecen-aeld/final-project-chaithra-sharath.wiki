@@ -27,3 +27,5 @@
 2. Interfacing components with GPIO capabilities to generate the custom image
 
 ## Demo video link
+
+[Link to demo video](https://drive.google.com/file/d/1sX2ox3o0TWFlJiuCQI57radafTuEK_u1/view?usp=sharing)
